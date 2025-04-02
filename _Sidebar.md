@@ -6,6 +6,6 @@
 * User Guide :book: 
     * [Basic Usage](User-Guide/Basic-Usage)
     * [Advanced Features](User-Guide/Advanced-Features)
-* [Social Media] (Social-Media)
+* [Social Media](Social-Media)
 * [FAQ :thought_balloon: ](FAQ)
 * [Contact :phone: ](Contact)
