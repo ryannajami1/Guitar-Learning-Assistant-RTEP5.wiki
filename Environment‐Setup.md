@@ -37,9 +37,9 @@ Plug Raspberry Pi into power, the PI is booted when a green light is on. You can
 If using hidden network in room 509, you can find Pi IP address by looking at the monitor by the entrance (picture attached). If your Pi is correctly connected to the network, a line containing "DHCPREQUEST" will appear which has your IP address and your Pi's hostname in parentheses (this is why it's important to have a unique one)
 
 # Hardware setup
-## Slot the Codec Zero hat onto the Pi
-## Create the guitar to codec connector
-Solder wires to the ground and signal connections of the 1/4" socket. Insulate the solder points. Then connect the other ends of the wires to the female 2-pin Molex connector.
-## Plug the guitar connector into the codecs male molex port
+1. Slot the Codec Zero hat onto the Pi
+2. Create the guitar to codec connector
+    Solder wires to the ground and signal connections of the 1/4" socket. Insulate the solder points. Then connect the other ends of the wires to the female 2-pin Molex connector.
+3. Plug the guitar connector into the codecs male molex port
 
 
