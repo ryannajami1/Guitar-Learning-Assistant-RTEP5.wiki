@@ -4,9 +4,9 @@
 ## Install clang-tidy
 ## Install NGINX
 ## Install libwebsockets
-## Clone the repo
-### HTTP
-### SSH (developer)
+# Clone the repo
+## HTTP
+## SSH (developer)
 
 # Compile the Repo
 
