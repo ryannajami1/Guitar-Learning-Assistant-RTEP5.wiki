@@ -6,8 +6,9 @@
 3. Laptop/ Computer :computer: 
 4. Guitar :guitar: 
 5. 1/4" Jack Cable/ Guitar Cable :electric_plug: 
-6. 1/4" Socket and 2 wires
-8. Raspberry Pi Codec Zero (https://www.raspberrypi.com/products/codec-zero/)
+6. 1/4" Socket
+7. 2 Pin Female Molex Header and wire
+9. Raspberry Pi Codec Zero (https://www.raspberrypi.com/products/codec-zero/)
 
 # Setting up the Raspbian image
 Credit to Giulia Lafratta 
@@ -35,5 +36,10 @@ Plug Raspberry Pi into power, the PI is booted when a green light is on. You can
 ### Extra info for UofG ENG5220 Labs
 If using hidden network in room 509, you can find Pi IP address by looking at the monitor by the entrance (picture attached). If your Pi is correctly connected to the network, a line containing "DHCPREQUEST" will appear which has your IP address and your Pi's hostname in parentheses (this is why it's important to have a unique one)
 
+# Hardware setup
+## Slot the Codec Zero hat onto the Pi
+## Create the guitar to codec connector
+Solder wires to the ground and signal connections of the 1/4" socket. Insulate the solder points. Then connect the other ends of the wires to the female 2-pin Molex connector.
+## Plug the guitar connector into the codecs male molex port
 
 
