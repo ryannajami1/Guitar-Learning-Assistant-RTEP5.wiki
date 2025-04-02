@@ -6,6 +6,7 @@
 3. Laptop/ Computer :computer: 
 4. Guitar :guitar: 
 5. 1/4" Jack Cable/ Guitar Cable :electric_plug: 
+6. 1/4" Socket and 2 wires
 
 # Setting up the Raspbian image
 Credit to Giulia Lafratta 
