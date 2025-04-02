@@ -7,6 +7,7 @@
 4. Guitar :guitar: 
 5. 1/4" Jack Cable/ Guitar Cable :electric_plug: 
 6. 1/4" Socket and 2 wires
+8. Raspberry Pi Codec Zero (https://www.raspberrypi.com/products/codec-zero/)
 
 # Setting up the Raspbian image
 Credit to Giulia Lafratta 
