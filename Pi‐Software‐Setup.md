@@ -1,4 +1,7 @@
 # Install required software
+Running `sudo ./init.sh` will run the following commands to initialise your environment so the code is able to be compiled.
+    If you are presented with the error message: "sudo: ./init.sh: command not found" the run `chmod +x ./init.sh` to enable it's execution
+    We do not recommend blindly running shell scripts, so please do look inside first e.g. `cat ./init.sh` 
 ## Update the OS
 `sudo apt update`
 ## Install Cmake
@@ -9,6 +12,7 @@
 `sudo apt install nginx`
 ## Install libwebsockets
 `sudo apt install libwebsockets-dev`
+
 # Clone the repo
 ## HTTP
 ## SSH (developer)
