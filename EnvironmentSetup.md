@@ -1,6 +1,6 @@
 # Prerequisites
 
-1. Network :signal_strength: 
+1. Network Connection :signal_strength: 
 2. Raspberry Pi :pie: 
 4. Micro-SD Card :card_file_box: 
 3. Laptop/ Computer :computer: 
