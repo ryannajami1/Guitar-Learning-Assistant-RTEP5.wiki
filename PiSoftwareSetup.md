@@ -5,6 +5,7 @@ Running `sudo ./init.sh` will run the following commands to initialise your envi
 
 ## Update the OS
 `sudo apt update`
+`sudo apt upgrade`
 ## Install Cmake
 `sudo apt install cmake`
 ## Install clang-tidy
