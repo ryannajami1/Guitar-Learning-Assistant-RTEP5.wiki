@@ -7,5 +7,6 @@
     * [Advanced Features](Advanced-Features)
 * Tid-Bits :brain: 
     * [Shutdown Procedure via terminal](TerminalShutdownProcedure)
+    * [WSL Guide For Windows Users](WSLGuideForWindowsUsers)
 * [Contact & Social Media :phone:](Contact&SocialMedia)
 * [FAQ :thought_balloon: ](FAQ)
