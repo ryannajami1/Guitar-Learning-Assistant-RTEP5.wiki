@@ -1,6 +1,6 @@
 * [Home](Home)
 * Getting Started :rocket: 
-    * [Environment Setup](EnvironmentSetup)
+    * [Environment Setup](Environment and Hardware Setup)
     * [Pi Software Setup](PiSoftwareSetup)
 * User Guide :book: 
     * [Basic Usage](Basic-Usage)
