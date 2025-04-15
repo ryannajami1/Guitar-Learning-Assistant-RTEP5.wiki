@@ -4,7 +4,10 @@ The user interface is implemented using a Web-Application. A web-based solution 
 
 ***
 
-The Web-Application stack consists of three pillars (
+The Web-Application stack consists of three pillars: Webserver, Web-App, Websocket. Upon startup, the main control unit (Raspberry Pi), starts a webserver (Nginx) hosting a Web-Application (developed in Angular), as well as a websocket (libwebsocket). Users can now access the hosted web-application using the correct URL. As a connection is established and the GUI appears on the user's device (client), the application automatically establishes a connection with teh websocket. This allows for fast, efficient, bi-directional communication between the client and the main control unit. (See figure below)
+
+![Web-App-System-Architecture](https://github.com/user-attachments/assets/299c622c-6f2c-49dc-9ef6-cc1d1ef9ebe3)
+
 
 ## Webserver (Nginx)
 <p align="center">
