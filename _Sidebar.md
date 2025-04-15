@@ -10,7 +10,7 @@
     * [WSL Guide For Windows Users](WSLGuideForWindowsUsers)
     * [SSH](ssh)
     * [Adding WIFI Credentials](WIFICredentials)
-* [Web-Application 💻](Web-Application)
+* Web-Application 💻
     * [Infrastructure](Infrastructure)
     * [Navigating the Interface](NavigatingTheInterface)
     * [Angular Components & Services](AngularComponents&Services)
