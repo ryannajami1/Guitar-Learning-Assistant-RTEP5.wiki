@@ -52,3 +52,12 @@ The Pi Codec Zero needs a slight modification to connect to the guitar input.
 4. Mount the Codec Zero Hat onto the Pi using the headers (do this with the Pi powered off)
 5. Secure the Codex Zero Hat in place using the mounting screws provided with the Hat
 5. Power up the Raspberry Pi
+
+# ALSA Setup
+Ensure that the dependency `libalsa2-dev` is installed.
+The Pi Codec Zero has a number of different sources for input and output that can be configured. 
+A working ALSA configuration file that set up the Aux input and speaker output with a reasonable input level for the guitar input is included in the git repo. This is automatically installed by the `init.sh` script, but if the configuration is changed, this can be reloaded by using the command `sudo alsactl restore -f alsa_config`.
+
+`alsamixer` can be used to adjust the configuration as needed, for example to change output volume or input level.
+
+More details for configuring the Pi Codec Zero Hat can be [found here](https://yosora.life/projects/programming/how-to-get-the-iqaudio-codec-zero-to-work/).
