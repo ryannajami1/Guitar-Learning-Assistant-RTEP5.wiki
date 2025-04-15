@@ -40,6 +40,7 @@ Given an Angular app exists, this app first needs to be built, with the build fi
 ## Running Nginx server
 
 - Start: `sudo systemctl start nginx`
+- Stop: `sudo systemctl stop nginx`
 - Restart: `sudo systemctl restart nginx`
 - Check Status: `sudo systemctl status nginx`
 
