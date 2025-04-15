@@ -43,6 +43,8 @@ Given an Angular app exists, this app first needs to be built, with the build fi
 - Restart: `sudo systemctl restart nginx`
 - Check Status: `sudo systemctl status nginx`
 
+***
+
 ## Accessing hosted Angular Web App
 
 - Open your browser and enter: `http://your-raspberry-ip/`
