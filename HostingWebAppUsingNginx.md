@@ -42,3 +42,9 @@ Given an Angular app exists, this app first needs to be built, with the build fi
 - Start: `sudo systemctl start nginx`
 - Restart: `sudo systemctl restart nginx`
 - Check Status: `sudo systemctl status nginx`
+
+## Accessing hosted Angular Web App
+
+- Open your browser and enter: `http://your-raspberry-ip/`
+   - This could e.g. be `http://192.168.52.229/`
+   - If the IP is unknown, use type `hostname -I` in your Raspberry Pi console
