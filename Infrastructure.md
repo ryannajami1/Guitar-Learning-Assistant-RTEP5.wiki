@@ -19,6 +19,8 @@ A webserver is required to host the developed Web-App. As part of the project re
 | lighttpd      | Smaller feature set and less popular than Nginx (less online resources)        |
 | Nodejs, Flask, ... | Non C++ based (requirement)                                               |
 
+Read more: [Hosting Web-App using Nginx](HostingWebAppUsingNginx)
+
 ## Web-Application Framework (Angular)
 <p align="center">
 <img src="https://github.com/user-attachments/assets/3ed81ccd-80e6-4d06-8954-7886a28fc956" width="300">
@@ -26,9 +28,13 @@ A webserver is required to host the developed Web-App. As part of the project re
 
 Angular as the Web-App framework of choice for this project. Angular is a typescript based frontend framework. Its feature heavy (State management, routing, HTTP client, Websocket support,...) nature makes it a great for developing a variety of Web-Apps. Similar technologies include React or Vue.js, however, Angular was chosen as project members already had some familiarity with Angular.
 
+Read more: [Angular Components & Services](AngularComponents&Services)
+
 ## Websocket (Libwebsocket)
 <p align="center">
 <img src="https://github.com/user-attachments/assets/f4f8e6ee-3f3d-42b2-9f74-c52b0a0d195d" width="300">
 </p>
 
 A websocket was used enable real-time, bi-directional communication between the Web-App and the main control unit (Raspberry Pi). To achieve this, libwebsockets was utilised, a websocket library natively installed on the OS used (Raspberry OS bookworm). Another library considered was uWebsockets, however, initial tests showed complications with this technology.
+
+Read more: [Websocket Setup](WebsocketSetup)
