@@ -14,6 +14,8 @@ Running `sudo ./init.sh` will run the following commands to initialise your envi
 `sudo apt install nginx`
 ## Install libwebsockets
 `sudo apt install libwebsockets-dev`
+## Install ALSA development library
+`sudo apt install libalsa2-dev`
 
 # Clone the repo
 ## HTTP
