@@ -1,15 +1,18 @@
 # Infrastructure of the Web-Application
 
+## Description 
 The user interface is implemented using a Web-Application. A web-based solution was chosen over native graphical-user-interfaces (e.g. using QT), for their flexibility of use. Relying would require the user to attach some sort of screen to the main processing unit (Raspberry Pi), to view the interface. Using Web-Servers, allows users to connect to interface using a URL on any of their own personal devices (Smartphone, Laptop, Tablet, ...). This makes the Guitar Learning Assistant compact and easy to transport, allowing users to carry it with them whereever the travel.
 
 ***
+
+## Architecture
 
 The Web-Application stack consists of three pillars: Webserver, Web-App, Websocket. Upon startup, the main control unit (Raspberry Pi), starts a webserver (Nginx) hosting a Web-Application (developed in Angular), as well as a websocket (libwebsocket). Users can now access the hosted web-application using the correct URL. As a connection is established and the GUI appears on the user's device (client), the application automatically establishes a connection with teh websocket. This allows for fast, efficient, bi-directional communication between the client and the main control unit. (See figure below)
 
 ![Web-App-System-Architecture](https://github.com/user-attachments/assets/299c622c-6f2c-49dc-9ef6-cc1d1ef9ebe3)
 
 
-## Webserver (Nginx)
+### Webserver (Nginx)
 <p align="center">
 <img src="https://github.com/user-attachments/assets/a5b80967-c6aa-46d6-92db-e6ae67879903" width="300">
 </p>
@@ -24,7 +27,7 @@ A webserver is required to host the developed Web-App. As part of the project re
 
 Read more: [Hosting Web-App using Nginx](HostingWebAppUsingNginx)
 
-## Web-Application Framework (Angular)
+### Web-Application Framework (Angular)
 <p align="center">
 <img src="https://github.com/user-attachments/assets/3ed81ccd-80e6-4d06-8954-7886a28fc956" width="300">
 </p>
@@ -33,7 +36,7 @@ Angular as the Web-App framework of choice for this project. Angular is a typesc
 
 Read more: [Angular Components & Services](AngularComponents&Services)
 
-## Websocket (Libwebsocket)
+### Websocket (Libwebsocket)
 <p align="center">
 <img src="https://github.com/user-attachments/assets/f4f8e6ee-3f3d-42b2-9f74-c52b0a0d195d" width="300">
 </p>
