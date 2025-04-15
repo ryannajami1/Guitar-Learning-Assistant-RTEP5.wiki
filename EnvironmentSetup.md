@@ -1,14 +1,16 @@
 # Prerequisites
 
-1. Network Connection :signal_strength: 
-2. Raspberry Pi :pie: 
-4. Micro-SD Card :card_file_box: 
-3. Laptop/ Computer :computer: 
+1. Raspberry Pi :pie: 
+2. Raspberry Pi Codec Zero Hat (https://www.raspberrypi.com/products/codec-zero/) :loud_sound:
+3. Micro-SD Card :floppy_disk: 
 4. Guitar :guitar: 
-5. 1/4" Jack Cable/ Guitar Cable :electric_plug: 
-6. 1/4" Socket
-7. 2 Pin Female Molex Header and wire
-9. Raspberry Pi Codec Zero (https://www.raspberrypi.com/products/codec-zero/)
+5. Laptop/ Computer :computer: 
+6. Network Connection :signal_strength: 
+7. Power supply :electric_plug: 
+8. 1/4" Jack Cable/ Guitar Cable 
+9. 1/4" Socket
+10. 2 Pin Male and Female Molex Header and wire
+
 
 # Setting up the Raspbian image
 Credit to Giulia Lafratta 
@@ -37,9 +39,16 @@ Plug Raspberry Pi into power, the PI is booted when a green light is on. You can
 If using hidden network in room 509, you can find Pi IP address by looking at the monitor by the entrance (picture attached). If your Pi is correctly connected to the network, a line containing "DHCPREQUEST" will appear which has your IP address and your Pi's hostname in parentheses (this is why it's important to have a unique one)
 
 # Hardware setup
-1. Slot the Codec Zero hat onto the Pi
-2. Create the guitar to codec connector
-    Solder wires to the ground and signal connections of the 1/4" socket. Insulate the solder points. Then connect the other ends of the wires to the female 2-pin Molex connector.
-3. Plug the guitar connector into the codecs male molex port
+The Pi Codec Zero needs a slight modification to connect to the guitar input.
 
-
+1. Solder a 2-pin male Molex header to the Left and Ground Aux inputs of the codec [shown in the image here](https://www.raspberrypi.com/documentation/accessories/audio.html#pinouts-4)
+2. Create the cable to connect the guitar input jack to the codec
+    - Solder wires to the ground and signal connections of the 1/4" socket
+    - Use heat shrink tube to protect the solder connections
+    - Crimp female Molex terminals onto the ends of the wires
+    - Twist the signal and ground wires wires together
+    - Push the crimp terminals into female 2-pin Molex connector (make sure that the signal and ground are in the correct order)
+3. Plug the guitar connector into the codec's male Molex port
+4. Mount the Codec Zero Hat onto the Pi using the headers (do this with the Pi powered off)
+5. Secure the Codex Zero Hat in place using the mounting screws provided with the Hat
+5. Power up the Raspberry Pi
