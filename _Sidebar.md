@@ -10,7 +10,8 @@
     * [WSL Guide For Windows Users](WSLGuideForWindowsUsers)
     * [SSH](ssh)
     * [Adding WIFI Credentials](WIFICredentials)
-* Web-Application Infrastructure 💻
+* [Web-Application 💻](Web-Application)
+    * [Infrastructure](Infrastructure)
     * [Navigating the Interface](NavigatingTheInterface)
     * [Angular Components & Services](AngularComponents&Services)
     * [Hosting Web-App using Nginx](HostingWebAppUsingNginx)
