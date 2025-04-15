@@ -2,8 +2,43 @@
 
 ## Initial setup
 
-### Setup Nginx
+### Installing Nginx
 
 Nginx can be installed on a Raspberry Pi 3B+ operating on Raspberry Pi OS Bookworm by running
 
 `sudo apt install nginx`
+
+After installing, an nginx directory should appear under `/etc/nginx`.
+
+### Hosting Angular App
+
+Given an Angular app exists, this app first needs to be built, with the build files then hosted by Nginx.
+
+1. Navigate to the Angular App directory (in this case `~/frontend/`)
+2. Run `ng build`
+3. Navigate to `./dist` to find the built files in there
+4. Move those files to `/var/wwww/`
+5. Edit `/etc/nginx/nginx.conf`, to comment out the line `include /etc/nginx/sites-enabled/*; `
+6. Create a new file `/etc/nginx/conf.d/guitar-trainer-angular-app.conf` and add the following code:
+      ```server {
+    listen 80;
+    server_name _;  # Or localhost
+
+    location / {  # Serve Angular from the root path
+        root /var/www/guitar-trainer-angular-app/browser;
+        index index.html;
+        try_files $uri $uri/ /index.html;
+        }
+    }
+7. Restart Nginx if needed using `sudo systemctl restart nginx`
+
+
+
+***
+
+
+## Running Nginx server
+
+- Start: `sudo systemctl start nginx`
+- Restart: `sudo systemctl restart nginx`
+- Check Status: `sudo systemctl status nginx`
