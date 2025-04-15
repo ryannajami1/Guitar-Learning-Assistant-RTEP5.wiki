@@ -1,5 +1,7 @@
 # Infrastructure of the Web-Application
 
+The user interface is implemented using a Web-Application. A web-based solution was chosen over native graphical-user-interfaces (e.g. using QT), for their flexibility of use. Relying would require the user to attach some sort of screen to the main processing unit (Raspberry Pi), to view the interface. Using Web-Servers, allows users to connect to interface using a URL on any of their own personal devices (Smartphone, Laptop, Tablet, ...). This makes the Guitar Learning Assistant compact and easy to transport, allowing users to carry it with them whereever the travel.
+
 ***
 
 The Web-Application stack consists of three pillars (
@@ -22,7 +24,11 @@ A webserver is required to host the developed Web-App. As part of the project re
 <img src="https://github.com/user-attachments/assets/3ed81ccd-80e6-4d06-8954-7886a28fc956" width="300">
 </p>
 
+Angular as the Web-App framework of choice for this project. Angular is a typescript based frontend framework. Its feature heavy (State management, routing, HTTP client, Websocket support,...) nature makes it a great for developing a variety of Web-Apps. Similar technologies include React or Vue.js, however, Angular was chosen as project members already had some familiarity with Angular.
+
 ## Websocket (Libwebsocket)
 <p align="center">
 <img src="https://github.com/user-attachments/assets/f4f8e6ee-3f3d-42b2-9f74-c52b0a0d195d" width="300">
 </p>
+
+A websocket was used enable real-time, bi-directional communication between the Web-App and the main control unit (Raspberry Pi). To achieve this, libwebsockets was utilised, a websocket library natively installed on the OS used (Raspberry OS bookworm). Another library considered was uWebsockets, however, initial tests showed complications with this technology.
