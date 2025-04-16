@@ -1,4 +1,6 @@
-# Overview
+# Fast Fourier Transform (FFT) processing in The Chordinator - Real Time Guitar Learning Assistant
+
+## Overview
 
 To process the input signals received when a chord is played, The Chordinator uses Fast Fourier Transforms.
 The device analyzes the audio input to identify frequencies so that chords can be matched to their respective value.
