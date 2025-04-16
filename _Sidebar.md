@@ -11,6 +11,7 @@
     * [SSH](ssh)
     * [Adding WIFI Credentials](WIFICredentials)
 * Web-Application 💻
+    * [Milestones](WebAppMilestones)
     * [Infrastructure](Infrastructure)
     * [Navigating the Interface](NavigatingTheInterface)
     * [Angular Components & Services](AngularComponents&Services)
