@@ -1,4 +1,7 @@
-* [Home](Home)
+* [Home 🏠 ](Home)
+    * [Purpose of this project](PurposeOfThisProject)
+    * [Releases](Releases)
+    * [Future Steps](FutureSteps)
 * Getting Started :rocket: 
     * [Environment and Hardware Setup](Environment-and-Hardware-Setup)
     * [Pi Software Setup](PiSoftwareSetup)
