@@ -1,4 +1,4 @@
-# Navigating the Web-App Interface
+# Navigating the Web-App Interface 🗺️ 
 
 The application consists of three main pages: Home, Practice & Settings. Users can switch between the individual pages using the navigation bar, which is either located at the left side of the screen (desktop) or at the bottom (mobile). All three pages in the mobile view are currently still under construction.
 
@@ -8,10 +8,10 @@ Desktop View                     | Mobile View
 
 
 
-## Home
+## Home 🏠 
 This page is currently under construction, but aims to show statistics about the practice sessions for the user. In the future it should help the user to get a better understanding of their weaknesses, advances and by that motivate the user to further practice their guitar skills.
 
-## Practice
+## Practice 🎸 
 ### Overview
 This is the heart of the application. It shows users the chords to play and provides feedback to the user as chords are played. At its centre, is a countdown timer bar, providing information about the time the chord needs to be played in. The chord to be played is shown above. A visual guide of the chord structure (the finger placement of the user on the guitar required to play this chord) is shown on the right. Three cards at the bottom provide statistics to the user. This includes: feedback on their last 5 chords played (correct/timeout/wrong), accuracy of this session in percent and their average response time (time the user required to play the correct chord after it appeared on screen).
 
@@ -47,5 +47,5 @@ As users play chords, one of three modals appears:
 
 
 
-## Settings
+## Settings ⚙️ 
 This page is currently under construction, but aims to allow users to change application specific settings. In the future, it should help users to manage their accounts, change settings (e.g. countdown length, chords to learn,...), etc. 
