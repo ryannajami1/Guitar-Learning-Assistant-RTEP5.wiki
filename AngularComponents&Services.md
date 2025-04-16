@@ -1,4 +1,4 @@
-This application was built with Angular 18 and PrimeNG 18, a UI library.
+This application was built with Angular 18 and PrimeNG 18, a UI library. The visual representation of the chords is implemented using [raphael.chord.js](https://justindarc.github.io/raphael.chord.js/) a library offered by [justindarc](https://github.com/justindarc).
 
 # Services
 The Angular app consists of three different services:
