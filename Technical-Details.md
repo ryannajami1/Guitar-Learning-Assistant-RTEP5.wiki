@@ -1,0 +1,3 @@
+Input
+FFT
+Chord Detection
