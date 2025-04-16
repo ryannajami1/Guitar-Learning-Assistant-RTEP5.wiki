@@ -1,11 +1,11 @@
 # Infrastructure of the Web-Application
 
-## Description 
+## Description ℹ️ 
 The user interface is implemented using a Web-Application. A web-based solution was chosen over native graphical-user-interfaces (e.g. using QT), for their flexibility of use. Relying would require the user to attach some sort of screen to the main processing unit (Raspberry Pi), to view the interface. Using Web-Servers, allows users to connect to interface using a URL on any of their own personal devices (Smartphone, Laptop, Tablet, ...). This makes the Guitar Learning Assistant compact and easy to transport, allowing users to carry it with them whereever the travel.
 
 ***
 
-## Architecture
+## Architecture 📐 
 
 The Web-Application stack consists of three pillars: Webserver, Web-App, Websocket. Upon startup, the main control unit (Raspberry Pi), starts a webserver (Nginx) hosting a Web-Application (developed in Angular), as well as a websocket (libwebsocket). Users can now access the hosted web-application using the correct URL. As a connection is established and the GUI appears on the user's device (client), the application automatically establishes a connection with teh websocket. This allows for fast, efficient, bi-directional communication between the client and the main control unit. (See figure below)
 
