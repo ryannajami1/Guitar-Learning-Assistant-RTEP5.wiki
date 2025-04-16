@@ -25,5 +25,11 @@ Standard C++ libraries are used for vector operations and I/O.
 
 ## Class: GuitarFFTProcessor
 
+_TEXT TO BE ADDED_
+
+## Signal Processing
+
+__TEXT TO BE ADDED__
+
 
 
