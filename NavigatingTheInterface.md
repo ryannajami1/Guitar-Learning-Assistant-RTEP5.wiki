@@ -24,7 +24,7 @@ This visual guide of the chord finger placement can be toggled to be on or off:
 
 A settings button opens a modal, allowing users to filter the chords they want to practice. They can choose between various pitches (chord letters of A, B, C, D, E, F & G) and their associated types/qualities (major, minor, diminished, ...): 
 
-![image](https://github.com/user-attachments/assets/920dc1ad-0c3c-403d-894e-5e81ae4b7fdf)
+![Frontend-GoogleChrome2025-04-1611-38-52online-video-cutter com-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/1dd7d719-77e1-4d7b-aaed-3eae44a5037b)
 
 As users play chords, one of three modals appears: 
 - "Correct chord played"
