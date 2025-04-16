@@ -41,4 +41,10 @@ _TEXT TO BE ADDED_
 
 ## Peak Detection - Algorithm and Implementation
 
+_TEXT TO BE ADDED_
+
+## Conversion from Signal -> Musical Note
+
+_TEXT TO BE ADDED_
+
 
