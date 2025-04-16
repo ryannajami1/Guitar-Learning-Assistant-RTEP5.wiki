@@ -1,10 +1,10 @@
 In alphabetical order here is our gorgeous dev squad:
 
-| Member| Role |
-| -------- | -------- |
-| Craig | 🪛  Hardware and Input |
-| Finlay | 🎸  Chord Detection |
-| Raphael | 💻  UI/UX + website backend |
-| Ryan | 📈  Fast Fourier Transform + Ideas Man |
-| Scott | 🔗  Devops + tech support |
+| Member| Agile Role | Technical Role |
+| --------|---- | -------- |
+| Craig | Developer |🪛  Hardware and Input |
+| Finlay | Developer |🎸  Chord Detection |
+| Raphael | Developer |💻  UI/UX + website backend |
+| Ryan | Product Owner |📈  Fast Fourier Transform + Ideas Man |
+| Scott | Scrum Master |🔗  Devops + tech support |
 
