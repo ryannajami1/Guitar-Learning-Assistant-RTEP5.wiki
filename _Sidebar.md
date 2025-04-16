@@ -20,10 +20,6 @@
     * [Angular Components & Services](AngularComponents&Services)
     * [Hosting Web-App using Nginx](HostingWebAppUsingNginx)
     * [Websocket Setup](WebsocketSetup)
-* Technical Details
-    * [Input]
-    * [FFT]
-    * [Chord Detection]
 
 * [Contact & Social Media :phone:](Contact&SocialMedia)
 * [Dev Team :muscle:](DevTeam)
