@@ -1,6 +1,6 @@
 # Hosting an Angular application using Nginx
 
-## Initial setup
+## Initial setup ⚙️ 
 
 ### Installing Nginx
 
@@ -35,7 +35,7 @@ Given an Angular app exists, this app first needs to be built, with the build fi
 ***
 
 
-## Running Nginx server
+## Running Nginx server 🏃‍♂️ 
 
 - Start: `sudo systemctl start nginx`
 - Stop: `sudo systemctl stop nginx`
@@ -44,7 +44,7 @@ Given an Angular app exists, this app first needs to be built, with the build fi
 
 ***
 
-## Accessing hosted Angular Web App
+## Accessing hosted Angular Web App 💻 
 
 - Open your browser and enter: `http://your-raspberry-ip/`
    - This could e.g. be `http://192.168.52.229/`
