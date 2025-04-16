@@ -29,7 +29,14 @@ _TEXT TO BE ADDED_
 
 ## Signal Processing
 
+### Hann Window Application
+
 _TEXT TO BE ADDED_
 
+### Frame Processing
+
+_TEXT TO BE ADDED_
+
+## Peak Detection - Algorithm and Implementation
 
 
