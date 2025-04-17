@@ -11,4 +11,11 @@ To get an understanding of if an analytical approach could be used on the freque
 As can be seen, the FFT had very clean and distinct peaks at the frequencies of the notes in the chord played. From this point it was decided to determine the notes in the chord by running a peak detection algorithm on the FFT data as this would run much faster than an AI model.
 
 ### Peak Detection
-![image](https://github.com/user-attachments/assets/740ace5d-1c4a-4352-994c-890c3993abdf)
+The peak detection algorithm works by having a horizontal mask which gets pushed up and down as it moves along the signal. If it notices a part of the signal has poked out the bottom of the mask, it marks that as a trough and if it notices a part of the signal pokes out the top of the mask it marks that as a peak. The width of the mask allows adjusting for the algorithms sensitivity as a thinner mask will allow for smaller bumps to be detected. Threshold sets the overall limit for detecting peaks. If a peak has been detected but its value is below the threshold it is ignored.
+
+_**Peak detection on a sine wave**_
+![peakdetection2-ezgif com-crop](https://github.com/user-attachments/assets/617e733c-1513-422f-946d-52de2fc78931)
+
+**_Peak detection on FFT data_**
+![peakdetection1-ezgif com-optimize](https://github.com/user-attachments/assets/8c90908e-500c-4900-bcf9-810f980ac638)
+
