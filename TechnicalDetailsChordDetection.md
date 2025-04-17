@@ -28,7 +28,7 @@ The threshold was found through experimentation by first finding the average val
 ### Frequencies to Notes
 To make the frequencies useable in chord detection, they had to be converted to a format that could represent musical notes. Notes are normally represented by a letter from A-G, an accident if needed (♯ or ♭) and an octave number. For example, 440Hz is generally considered the note A4. These strings while understandable by humans is not a very useful format for a chord lookup algorithm so a numerical system was used instead. A number was used to represent each note where the number was the number of half steps the note is from A4. For example, A♯4 would be 1 and A♭4 would be -1. This could be calculated using the following formula:
 
-$$\text{Note Number} = \text{round}(\frac{\text{frequency}}{440.0\text{Hz}})$$
+$$\text{Note Number} = \text{round}(\log_2(\frac{\text{frequency}}{440.0\text{Hz}}))$$
 
 This is useful for two reasons:
 1. Octave information can be stripped away by taking the modulus of the note number with respect to 12.
