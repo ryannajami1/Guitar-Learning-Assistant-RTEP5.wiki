@@ -34,3 +34,26 @@ This is useful for two reasons:
 1. Octave information can be stripped away by taking the modulus of the note number with respect to 12.
 2. The interval between two notes could be found be finding the difference between them.
 
+## Chord Lookup
+Chord identification was split into two sections:
+1. Chord type identification
+2. Root note identification
+
+They are split because they are concerned with two separate tasks - chord type detection cares about the distance between notes ie their relative pitch, while root note detection cares about the absolute pitch of the main frequency the chord is based around. Combining these two things gives the full chord name.
+
+### Chord Type Identification
+Now that the notes had been identified, the chords could be determined by getting the intervals between the notes and using a lookup table. Using the intervals between the notes let the chord type be identified ignoring the pitch of the chord. 
+
+The following table gives an example of some of the chord types in the interval lookup table. Note the interval to the 8th (the root note an octave above) is also included.
+
+|Chord Type|Intervals|Intervals (in half steps from each other)|
+|-|-|-|
+|Major|1st M3rd 5th|4,3,5|
+|Minor|1st m3rd 5th|3,4,5|
+|Major 7th|1st M3rd 5th M7th|4,3,4,1|
+|Dominant 7th|1st M3rd 5th m7th|4,3,3,2|
+
+This worked well for higher pitched chords however for lower pitched chords the harmonic frequencies (frequencies produced by the strings interferecing with each other) became more of a problem. However since these patterns of harmonics were very predictable and reproducable across different guitars, they could be added into the lookup table as edge cases. For example, the E Major chord was best detected when looking for the interval set (2,2,3,5) instead of (4,3,5) and the A Dominant 7th chord was best matched with (2,2,1,2,3,1,1) or (2,2,1,2,3,2) instead of (4,3,3,2). Because these harmonic patterns were very chord specific adding these extra entries to the lookup table did not create any false positives with other chords. Later the inversions were also added for Major and Minor chords as it was noticed as a lot of Major chords were picked up as inversions by accident due to harmonics which broke the lookup table.
+
+### Root Note Identification
+When playing a chord, the root note is normally the lowest note in the chord. This is the first thing the root detection algorithm tries. It chooses the root as the lowest note, then calculates the intervals accordingly and checks if there is a match. If there is no match, it assumed that the lowest note must of been a rouge lower harmonic so it removes that and chooses the second highest note as the root. If there is still no match, any notes that only appeared in one octave are removed before the final chord match attempt with the new lowest note being taken as the root. This final method came from noticing that the main frequencies of the chords tended to pop up multiple times in the FFT while the harmonics often only appeared once.
