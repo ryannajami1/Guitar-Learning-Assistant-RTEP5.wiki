@@ -23,7 +23,7 @@
 * Technical-Details ⚙️ 
     * [Input](TechnicalDetailsInput)
     * [FFT](TechnicalDetailsFFT)
-    * [Chord Detection](TechnicalDetailsFFT)
+    * [Chord Detection](TechnicalDetailsChordDetection)
 
 * [Contact & Social Media :phone:](Contact&SocialMedia)
 * [Dev Team :muscle:](DevTeam)
