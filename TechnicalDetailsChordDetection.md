@@ -23,7 +23,7 @@ _**Peak detection on a sine wave**_
 
 ![peakdetection2-ezgif com-crop](https://github.com/user-attachments/assets/617e733c-1513-422f-946d-52de2fc78931)
 
-The threshold was found through experimentation by first finding the average value of the FFT data, then adjusting it so that only the important frequencies in detecting the chord were included.
+The threshold was found through experimentation by first finding the average value of the FFT data, then adjusting it so that only the important frequencies in detecting the chord were included. The peak detection algorithm was first written in Python for its quicker development and easy visualisation packages and was later converted to C++ for the final version.
 
 ### Frequencies to Notes
 To make the frequencies useable in chord detection, they had to be converted to a format that could represent musical notes. Notes are normally represented by a letter from A-G, an accident if needed (♯ or ♭) and an octave number. For example, 440Hz is generally considered the note A4. These strings while understandable by humans is not a very useful format for a chord lookup algorithm so a numerical system was used instead. A number was used to represent each note where the number was the number of half steps the note is from A4. For example, A♯4 would be 1 and A♭4 would be -1. This could be calculated using the following formula:
