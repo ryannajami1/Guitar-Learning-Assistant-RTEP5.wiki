@@ -1,0 +1,2 @@
+## Guitar Setup
+For best results, set your guitar to use the neck/middle pickup and turn the tone knobs as low as they go. This should produce a duller, slightly muffled sound when connected to an amp as opposed to a bright sound with more emphasis on the higher notes.
