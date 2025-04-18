@@ -15,7 +15,7 @@ After installing, an nginx directory should appear under `/etc/nginx`.
 Given an Angular app exists, this app first needs to be built, with the build files then hosted by Nginx.
 
 1. Navigate to the Angular App build directory (in this case `~/frontend/dist/`)
-2. Move the `guitar-trainer-angular-app` directory (contains the build files) to `/var/wwww/`
+2. Move the `guitar-trainer-angular-app` directory (contains the build files) to `/var/wwww/`. Therefore use `sudo cp -r * /var/www/`
 3. Edit `/etc/nginx/nginx.conf`, to comment out the line `include /etc/nginx/sites-enabled/*; `
 4. Create a new file `/etc/nginx/conf.d/guitar-trainer-angular-app.conf` and add the following code:
       ```server {
