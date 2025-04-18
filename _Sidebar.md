@@ -8,11 +8,6 @@
 * User Guide :book: 
     * [Basic Usage](Basic-Usage)
     * [Advanced Features](Advanced-Features)
-* Tid-Bits :brain: 
-    * [Shutdown Procedure via terminal](TerminalShutdownProcedure)
-    * [WSL Guide For Windows Users](WSLGuideForWindowsUsers)
-    * [SSH](ssh)
-    * [Adding WIFI Credentials](WIFICredentials)
 * Web-Application 💻
     * [Milestones](WebAppMilestones)
     * [Infrastructure](Infrastructure)
@@ -24,7 +19,12 @@
     * [Input](TechnicalDetailsInput)
     * [FFT](TechnicalDetailsFFT)
     * [Chord Detection](TechnicalDetailsChordDetection)
-
+    * [Devops](TechnicalDetailsDevops)
+* Tid-Bits :brain: 
+    * [Shutdown Procedure via terminal](TerminalShutdownProcedure)
+    * [WSL Guide For Windows Users](WSLGuideForWindowsUsers)
+    * [SSH](ssh)
+    * [Adding WIFI Credentials](WIFICredentials)
 * [Contact & Social Media :phone:](Contact&SocialMedia)
 * [Dev Team :muscle:](DevTeam)
 * [FAQ :thought_balloon: ](FAQ)
