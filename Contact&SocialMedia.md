@@ -10,3 +10,4 @@ https://www.instagram.com/raspberryriff/
 https://www.instagram.com/raspberryriff/
 
 # Blog Posts
+https://medium.com/@team29gangstas
