@@ -1,0 +1,4 @@
+Chronological order:
+1. [V1.0.0](https://github.com/ryannajami1/Guitar-Learning-Assistant-RTEP5/releases/tag/v1.0.0) First release, functionality as envisioned
+2. [v1.0.1](https://github.com/ryannajami1/Guitar-Learning-Assistant-RTEP5/releases/tag/v1.0.1) Second release, improved the reliability of the chord detection
+2. [v1.1.0](https://github.com/ryannajami1/Guitar-Learning-Assistant-RTEP5/releases/tag/v1.1.0) Third and final release, Code in the state of perfection, Bugs removed, and most importantly functionality added that automatic configures the websockets and website IP (previously required configuration upon being given a new dynamic IP) 
