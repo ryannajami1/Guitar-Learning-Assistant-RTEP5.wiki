@@ -54,6 +54,11 @@ The Pi Codec Zero needs a slight modification to connect to the guitar input.
 5. Power up the Raspberry Pi
 
 # ALSA Setup
+Edit `/boot/firmware.config.txt` and comment out the line `dtparam=audio=on` to diable the default sound card. The line should become `#dtparam=audio=on.
+Then find the line `dtoverlay=vc4-kms-v3d` and edit it to `dtoverlay=vc4-kms-v3d,noaudio` to diable HDMI audio [1].
+
+Then reboot using `sudo reboot`.
+
 Ensure that the dependency `libalsa2-dev` is installed.
 The Pi Codec Zero has a number of different sources for input and output that can be configured. 
 A working ALSA configuration file that set up the Aux input and speaker output with a reasonable input level for the guitar input is included in the git repo. This is automatically installed by the `init.sh` script, but if the configuration is changed, this can be reloaded by using the command `sudo alsactl restore -f alsa_config`.
@@ -61,3 +66,5 @@ A working ALSA configuration file that set up the Aux input and speaker output w
 `alsamixer` can be used to adjust the configuration as needed, for example to change output volume or input level.
 
 More details for configuring the Pi Codec Zero Hat can be [found here](https://yosora.life/projects/programming/how-to-get-the-iqaudio-codec-zero-to-work/).
+
+[1] https://yosora.life/projects/programming/how-to-get-the-iqaudio-codec-zero-to-work/
