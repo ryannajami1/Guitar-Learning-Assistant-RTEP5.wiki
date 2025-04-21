@@ -13,6 +13,13 @@ If you're curious about our project, be sure to follow us on our social media ch
 # Blog Posts 📖 
 [Read our articles on Medium!](https://medium.com/@team29gangstas)
 
+List of posts:
+* [Real-Time Audio Input for Chord Detection using ALSA](https://medium.com/p/bb125bf71ebd)
+* [Understanding Fast Fourier Transforms for Real-Time Pitch Detection with Guitar](https://medium.com/p/68e8c43e1654)
+* [Chord Detection Methods for Raspberry Pi](https://medium.com/p/d51676151a0d)
+* [Serving Your Angular App from a Raspberry Pi: A Practical Guide](https://medium.com/p/74aa10f1c287)
+* [Real-Time Web Applications with Angular and libwebsockets: A Lightweight Duo for Fast Communication](https://medium.com/p/a6cfc65233c8)
+
 # Reach Analysis 📈 
 
 > All numbers are according to the 21st of April, by the time of your read they may have changed a lot!
