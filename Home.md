@@ -18,9 +18,11 @@ Key features include:
 
 ***
 
-### Table of contents
+## Table of contents
 
-> PLEASE USE THE HANDY SIDEBAR FOR NAVIGATION:)
+Find out more about the project in this Wiki!
+
+### ➡️  PLEASE USE THE HANDY SIDEBAR FOR NAVIGATION 😄 
 
 
 * [Home 🏠 ](Home)
