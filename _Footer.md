@@ -16,6 +16,7 @@
     * [Hosting Web-App using Nginx](HostingWebAppUsingNginx)
     * [Websocket Setup](WebsocketSetup)
 * Technical-Details ⚙️ 
+    * [High Level Design](TechnicalDetailsHighLevelDesign)
     * [Input](TechnicalDetailsInput)
     * [FFT](TechnicalDetailsFFT)
     * [Chord Detection](TechnicalDetailsChordDetection)
