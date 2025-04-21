@@ -3,7 +3,8 @@
 
 The backend WebSocket server is implemented using [[libwebsockets](https://libwebsockets.org/)](https://libwebsockets.org/), a lightweight C library designed for fast, efficient real-time communication. It establishes a bi-directional channel between the frontend (Angular Web-App) and the backend running on the Raspberry Pi, enabling low-latency feedback for guitar chord detection.
 
----
+
+***
 
 ## Architecture & Program Flow 🧠
 
@@ -18,7 +19,7 @@ This design ensures scalable connection handling. A helper function `LWS_SendMes
 
 A global WebSocket pointer (`global_wsi`) is stored upon client connection, giving other parts of the backend (such as the audio processor) the ability to send messages to the frontend in real time.
 
----
+***
 
 ## Multithreading & Performance 🧵⚡
 
@@ -34,7 +35,7 @@ This threaded design guarantees that:
 - Audio processing is uninterrupted by network communication.
 - WebSocket traffic is handled responsively.
 
----
+***
 
 ## Benefits & Extensibility 🔧
 
@@ -47,13 +48,13 @@ This architecture is optimized for **performance, real-time interaction, and mod
 
 The WebSocket backend acts as a communication bridge between the Angular frontend and the audio processing logic, forming the core of an interactive guitar training system.
 
----
+***
 
 # WebSocket Frontend Integration 🎯
 
 The frontend connects to the backend WebSocket server using a custom Angular service: `WsService`. It manages the WebSocket lifecycle and distributes messages reactively using RxJS.
 
----
+***
 
 ## Automatic URL Construction 🌍
 
@@ -67,7 +68,7 @@ this.socketUrl = `${protocol}://${hostname}:9000`;
 
 This approach allows seamless switching between `ws://` and `wss://` based on whether the app is accessed via HTTP or HTTPS.
 
----
+***
 
 ## Reactive WebSocket Handling 📡
 
