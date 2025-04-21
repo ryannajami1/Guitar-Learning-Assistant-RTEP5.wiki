@@ -1,5 +1,6 @@
 # Chord Detection
 > For more detail, check out our medium article on chord detection [here](https://medium.com/@team29gangstas/chord-detection-methods-for-raspberry-pi-d51676151a0d)
+
 Chord detection is not a new task and has been implemented in various ways. Most methods are broken down into two steps:
 1. Determine the notes being played.
 2. Figure out the chord based on the notes.
