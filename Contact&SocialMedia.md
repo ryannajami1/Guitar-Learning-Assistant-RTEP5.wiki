@@ -30,7 +30,7 @@ Our main channel for user interaction is Instagram. While starting off with a sm
 | **Post** | **View Count** | **% of Non-Followers in Views** | **Accounts Reached** | **Total Watch Time** |
 |----------|----------------|---------------------------------|----------------------|----------------------|
 | Post 1   | 1,552          | 96%                             | 1,061                | 3 hours 30 minutes   |
-| Post 2   | 1,120          | 98%                             | 775                  | 1 hour 35 minutes    |
+| Post 2   | 1,120          | 98%                             | 845                  | 1 hour 35 minutes    |
 
 ### Reach beyond follower base
 Both posts demonstrate a strong reach beyond our follower base, with more than 95% of views coming from non-followers. This suggests that our content is being discovered by a wider audience.
