@@ -5,6 +5,8 @@ The Websocket server is implemented using [libwebsockets](https://libwebsockets.
 
 All Websocket specific files can be found in `/src/websocket`.
 
+> For more information: check out or [article on Medium](https://medium.com/@team29gangstas/real-time-web-applications-with-angular-and-libwebsockets-a-lightweight-duo-for-fast-communication-a6cfc65233c8)! Describing the setup in more detail
+
 
 ***
 
