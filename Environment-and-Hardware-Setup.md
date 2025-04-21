@@ -18,7 +18,7 @@ Credit to Giulia Lafratta
 The link below has the guide for all platforms
 https://www.raspberrypi.com/software/
 
-Fadora linux: sudo dnf install rpi-imager
+Fedora linux: sudo dnf install rpi-imager
 
 ## Using the Imager
 Plug in SD card into your laptop (in the appropriate slot or using a USB adapter)
@@ -42,16 +42,24 @@ If using hidden network in room 509, you can find Pi IP address by looking at th
 The Pi Codec Zero needs a slight modification to connect to the guitar input.
 
 1. Solder a 2-pin male Molex header to the Left and Ground Aux inputs of the codec [shown in the image here](https://www.raspberrypi.com/documentation/accessories/audio.html#pinouts-4)
+<img src="https://github.com/user-attachments/assets/5bbc567b-0346-41aa-a771-d29b2d290918" height=350>
+
 2. Create the cable to connect the guitar input jack to the codec
     - Solder wires to the ground and signal connections of the 1/4" socket
     - Use heat shrink tube to protect the solder connections
     - Crimp female Molex terminals onto the ends of the wires
     - Twist the signal and ground wires wires together
     - Push the crimp terminals into female 2-pin Molex connector (make sure that the signal and ground are in the correct order)
-3. Plug the guitar connector into the codec's male Molex port
+<img src="https://github.com/user-attachments/assets/85ad74c9-edbf-4c57-bad8-38380b7aded0" height=350>
+
+3. Plug the guitar connector into the male Molex connector on the codec
+<img src="https://github.com/user-attachments/assets/ba795a01-ec4d-4ba6-8848-c699bd4690d2" height=350>
+
 4. Mount the Codec Zero Hat onto the Pi using the headers (do this with the Pi powered off)
 5. Secure the Codex Zero Hat in place using the mounting screws provided with the Hat
 5. Power up the Raspberry Pi
+
+<img src="https://github.com/user-attachments/assets/eebc4126-89b1-45b2-9803-2ba0b588f1ac" height=350>
 
 # ALSA Setup
 Edit `/boot/firmware.config.txt` and comment out the line `dtparam=audio=on` to diable the default sound card. The line should become `#dtparam=audio=on.
