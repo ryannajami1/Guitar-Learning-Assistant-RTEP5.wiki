@@ -52,7 +52,7 @@ After success on Instagram, we decided to post our two most successful reels on 
 
 ### Analysis of the two best posts
 | **Post** | **View Count** | **% of Non-Followers in Views** | **Time Shared** |**Bookmarks** | **Total Watch Time** |
-|----------|----------------|---------------------------------|----------------------|----------------------|
+|----------|----------------|---------------------------------|----------------------|-----------|-----------|
 | [Link](https://vm.tiktok.com/ZNdYmFtBT/)   | 1,121          | 100%                             | 4 |  1| 1 hours 25 minutes   |
 | [Link](https://vm.tiktok.com/ZNdYmd1Qf/)   | 279          | 100%                             | 0    |  1            | 28 minutes    |
 
