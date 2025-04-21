@@ -11,7 +11,7 @@ Further more, CMake seamlessly enable our linter, clang-tidy
 Basing our linting configuartion from a google project's we gained incredibly consistent code that was much more likely to include safe features such as defined type conversions, and memory management handling.
 Whilst the linter was rather strict, clang-tidy has the feature ```--fix-errors``` which easily solved all deterministic issues. 
 ## Ctest
-The use of CTest with CMake was a breath of fresh ear in comparison to previous Cpp project where I found the over complex setup of google tests to be a burden.
+The use of CTest with CMake was a breath of fresh air in comparison to previous Cpp project where I found the over complex setup of google tests to be a burden.
 With CTest the creation, running and maintenance of unit tests was a breaze. Enabling the ability to do test-driven-development
 # Version Control + CI/CD
 The team masterly utalised branches, rebasing, forks, cherry-picking, merges/ push request, squashing, amend commits, and many other git techniques to ensure clean workspaces, friction free development, and clear delegation/ attribution of work.
