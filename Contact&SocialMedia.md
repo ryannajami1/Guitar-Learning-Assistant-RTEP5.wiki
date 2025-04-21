@@ -15,7 +15,7 @@ If you're curious about our project, be sure to follow us on our social media ch
 
 # Reach Analysis 📈 
 
-> All numbers are according ot the 21st of April
+> All numbers are according to the 21st of April, by the time of your read they may have changed a lot!
 
 We were curious about how many people we could reach through our different social media channels, so we put together a short outreach analysis:
 
