@@ -1,5 +1,9 @@
 Real-time audio input is a common task for many applications, with many different factors to consider to balance the quality of the input stream against the real-time latency requirements for a given system. The design decisions made in the input code of the Raspberry Riff are tailored to the requirements of the application of real-time chord detection, ensuring that there is sufficient data recorded to enable all chords to be detected, while minimising noticable latency to the user.
 
+
+> Also check out our [article on Medium](https://medium.com/@team29gangstas/real-time-audio-input-for-chord-detection-using-alsa-bb125bf71ebd) for more information about this topic! 
+
+
 # Audio Input
 
 Audio input is handled through the ALSA library. This is a software framework in the Linux kernel that provides a common API for all sound card devices. Audio data can therefore be streamed from any soundcard attached to a computer using the same code, however different sound cards may have different limits on parameters such as sampling rate and audio sample format. The soundcard used in the Raspberry Riff if the [Raspberry Pi Codec Zero](https://www.raspberrypi.com/products/codec-zero/).
