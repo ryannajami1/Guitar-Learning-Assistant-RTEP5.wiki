@@ -1,4 +1,4 @@
-Full Table of Contents:
+# Table of Contents
 
 * [Home 🏠 ](Home)
 * [Purpose of this project :thought_balloon:](PurposeOfThisProject)
