@@ -1,4 +1,5 @@
 * [Home 🏠 ](Home)
+* [Purpose of this project :thought_balloon:](PurposeOfThisProject)
 * Getting Started :rocket: 
     * [Environment and Hardware Setup](Environment-and-Hardware-Setup)
     * [Pi Software Setup](PiSoftwareSetup)
@@ -22,7 +23,6 @@
     * [WSL Guide For Windows Users](WSLGuideForWindowsUsers)
     * [SSH](ssh)
     * [Adding WIFI Credentials](WIFICredentials)
-* [Purpose of this project :thought_balloon:](PurposeOfThisProject)
 * [Releases :bird:](Releases)
 * [Future Steps :foot: ](FutureSteps)
 * [Contact & Social Media :phone:](Contact&SocialMedia)
