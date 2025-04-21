@@ -1,16 +1,30 @@
-Welcome to the Guitar-Learning-Assistant-RTEP5 wiki!
-Contained inside is several helpful guides e.g.:
+# 🎸 Guitar Learning Assistant — Project Overview
 
-* Detailed initialisation and setup guides
-* Useful tid-bits for development on a raspberry pi
-* Information on the project, such as motivation and social media links
+Welcome to our Wiki! This project is part of the RTEP5 coursework and designed to help aspiring guitar players to improve their chord recognition and skills through real-time feedback and visual training. Using audio signal processing and a user-friendly web-app, we gamified learning the guitar!
 
-PLEASE USE THE HANDY SIDEBAR FOR NAVIGATION:)
+## 🚀 What Is This Project About?
+The Guitar Learning Assistant is a Raspberry Pi-powered system that listens to guitar input, detects the chord being played using frequency analysis, and communicates the results to a responsive web application. The app displays the target chord, shows a countdown, and gives feedback on whether the correct chord was played in time — all in real-time.
+
+Key features include:
+
+🎤 Real-time Audio Processing with FFT-based chord detection
+
+🌐 WebSocket Communication using libwebsockets for seamless Web-App integration
+
+📱 Angular Web App as a User-Interface
+
+📊 Interactive Chord Trainer with random chord generation and customizable settings
 
 
-Links to other topics:
+***
+
+### Table of contents
+
+> PLEASE USE THE HANDY SIDEBAR FOR NAVIGATION:)
+
 
 * [Home 🏠 ](Home)
+* [Purpose of this project :thought_balloon:](PurposeOfThisProject)
 * Getting Started :rocket: 
     * [Environment and Hardware Setup](Environment-and-Hardware-Setup)
     * [Pi Software Setup](PiSoftwareSetup)
@@ -34,7 +48,6 @@ Links to other topics:
     * [WSL Guide For Windows Users](WSLGuideForWindowsUsers)
     * [SSH](ssh)
     * [Adding WIFI Credentials](WIFICredentials)
-* [Purpose of this project :thought_balloon:](PurposeOfThisProject)
 * [Releases :bird:](Releases)
 * [Future Steps :foot: ](FutureSteps)
 * [Contact & Social Media :phone:](Contact&SocialMedia)
